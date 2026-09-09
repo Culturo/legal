@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated: May 13, 2026**
+**Last updated: June 12, 2026**
 
 This Privacy Policy explains how Culturo LLC ("we," "us," "our," or "Culturo") collects, uses, and protects information when you use the Culturo mobile application, websites, and related services (the "Service"). We've written it in plain language because the relationship between what an app does with your data and what it tells you it does should be clear.
 
@@ -14,7 +14,7 @@ We collect three categories of information:
 
 ### Information you give us directly
 
-- **Account identifiers** — email address (or Apple/Google sign-in identifier), first name, public handle, date of birth (used for age verification only)
+- **Account identifiers** — email address (or Apple/Google sign-in identifier), first name, public handle, date of birth (used for age verification and age-appropriate features such as suppressing alcohol- and driving-related suggestions for travelers below the legal age at a destination)
 - **Trip preferences** — travel style, pace preference, depth preference, food preferences, allergies, dietary restrictions, favorite cuisines, languages spoken
 - **Optional identity context** — gender (if you provide it), LGBTQ+ safety preference (opt-in), cultural passions (heritage, military, religious, etc. — all opt-in)
 - **Home location** — city/region you tell us is your home base, rounded to ~1km precision (we do not store precise coordinates)
@@ -73,7 +73,7 @@ We do not share your information with advertisers, data brokers, or marketing co
 
 ## 5. International data transfers
 
-Culturo is operated from the United States and uses service providers in the United States and the European Union. If you are located outside these regions, your information will be transferred to and processed in jurisdictions whose laws may differ from yours. By using the Service, you consent to these transfers.
+Culturo is operated from the United States and uses service providers in the United States and the European Union. If you are located outside these regions, your information will be transferred to and processed in jurisdictions whose laws may differ from yours. Where we transfer personal data from the United Kingdom or the EEA to a country without an adequacy decision, we rely on appropriate safeguards required by law — such as the UK International Data Transfer Agreement (IDTA) or EU Standard Contractual Clauses with the relevant service provider.
 
 ## 6. How long we keep your information
 
@@ -85,18 +85,18 @@ Culturo is operated from the United States and uses service providers in the Uni
 
 Depending on your location, you may have the following rights:
 
-- **Access** — see what data we have about you (visible in your profile + accessible by request to hello@culturo.com)
+- **Access** — see what data we have about you (visible in your profile + accessible by request to hello@culturoapp.com)
 - **Correction** — update inaccurate information (do this in the app's profile screen, or email us)
 - **Deletion** — delete your account and all associated data via the in-app "Delete my account" flow
-- **Data portability** — request a copy of your data in a structured format (email hello@culturo.com)
+- **Data portability** — request a copy of your data in a structured format (email hello@culturoapp.com)
 - **Opt out of marketing** — we send minimal product email; unsubscribe links are in every email
 - **Withdraw consent** — for opt-in features (LGBTQ+ safety preference, identity passions, etc.) — turn the toggle off
 
 For California residents (CCPA/CPRA): You have additional rights, including the right to know what information we have, to delete it, to correct inaccurate information, to opt out of "sales" of personal information (we don't sell), and to non-discrimination for exercising your rights.
 
-For EU/EEA residents (GDPR): We process data based on (a) consent (for opt-in features), (b) contract performance (to operate the Service), and (c) legitimate interest (for analytics and product improvement). You have rights to access, correction, deletion, portability, restriction, and to object. You can lodge a complaint with your local data protection authority.
+For EU/EEA and UK residents (GDPR / UK GDPR): We process data based on (a) consent (for opt-in features), (b) contract performance (to operate the Service), and (c) legitimate interest (for analytics and product improvement). You have rights to access, correction, deletion, portability, restriction, and to object. You can lodge a complaint with your local data protection authority — in the UK, the Information Commissioner's Office (ICO); in Ireland, the Data Protection Commission (DPC); in the Netherlands, the Autoriteit Persoonsgegevens (AP).
 
-To exercise any right, email hello@culturo.com.
+To exercise any right, email hello@culturoapp.com.
 
 ## 8. Security
 
@@ -114,7 +114,9 @@ We are early-stage and not yet SOC 2 certified. We hold ourselves to commercial-
 
 ## 9. Children's privacy
 
-Culturo is not intended for users under 18. We do not knowingly collect information from anyone under 18. If you believe a child has provided us with information, please contact hello@culturo.com and we will delete it.
+You must be **18 or older** to create a Culturo account. Culturo is intended for adults: we verify age at sign-up by date of birth and do not permit accounts for, or knowingly collect personal information from, anyone under 18. If you believe someone under 18 has created an account or provided us with personal information, please contact hello@culturoapp.com and we will remove it promptly.
+
+(Our app store age rating reflects the suitability of the app's *content*, which is a separate matter from this 18+ requirement to hold an account.)
 
 ## 10. Changes to this Policy
 
@@ -122,7 +124,7 @@ We may update this Privacy Policy as the Service evolves. When we make material 
 
 ## 11. Contact us
 
-Questions about this Privacy Policy or about your data? Email hello@culturo.com. We respond within a few business days.
+Questions about this Privacy Policy or about your data? Email hello@culturoapp.com. We respond within a few business days.
 
 ---
 

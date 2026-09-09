@@ -12,7 +12,7 @@ If you do not agree to these Terms, do not use the Service.
 
 You must be at least 18 years old to create an account and use Culturo. By creating an account, you confirm that you meet this age requirement.
 
-You are responsible for maintaining the confidentiality of your account credentials and for all activity that occurs under your account. Notify us immediately at hello@culturo.com if you suspect unauthorized access.
+You are responsible for maintaining the confidentiality of your account credentials and for all activity that occurs under your account. Notify us immediately at hello@culturoapp.com if you suspect unauthorized access.
 
 ## 2. What Culturo does (and does not do)
 
@@ -34,7 +34,7 @@ We use your information to build trips for you, improve our recommendations over
 
 Trips, recommendations, and cultural context cards in Culturo are generated using AI models (currently Anthropic's Claude). AI-generated content may contain inaccuracies, outdated information, or errors. We work to minimize these but cannot guarantee perfect accuracy.
 
-If you notice a meaningful error in generated content, please report it via the in-app feedback channel or to hello@culturo.com so we can investigate.
+If you notice a meaningful error in generated content, please report it via the in-app feedback channel or to hello@culturoapp.com so we can investigate.
 
 ## 5. Acceptable use
 
@@ -94,7 +94,7 @@ These Terms are governed by the laws of the State of North Carolina, United Stat
 
 ## 15. Contact
 
-Questions about these Terms? Email hello@culturo.com.
+Questions about these Terms? Email hello@culturoapp.com.
 
 ---
 
