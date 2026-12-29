@@ -1,6 +1,6 @@
 # Terms of Service
 
-**Last updated: May 13, 2026**
+**Last updated: December 29, 2026**
 
 Welcome to Culturo. These Terms of Service ("Terms") govern your access to and use of the Culturo mobile application, related websites, and services (collectively, the "Service") operated by Culturo LLC ("we," "us," "our," or "Culturo"). By accessing or using the Service, you agree to be bound by these Terms.
 
@@ -98,4 +98,4 @@ Questions about these Terms? Email hello@culturoapp.com.
 
 ---
 
-*Culturo is operated by Culturo LLC, based in North Carolina, USA.*
+*Culturo is operated by Culturo LLC, based in Virginia, USA.*

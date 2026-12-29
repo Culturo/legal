@@ -20,6 +20,9 @@ We collect three categories of information:
 - **Home location** — city/region you tell us is your home base, rounded to ~1km precision (we do not store precise coordinates)
 - **Trip data** — the destinations, dates, companions, and feedback you log when planning trips
 - **Communications** — what you send to us when you submit feedback or contact support
+- **Pictures you choose** — if you add a booking or an event ticket from a photo or screenshot, we receive only the picture you pick or take. We send it to Anthropic's Claude to read the details. We keep the details, not the picture. Anthropic may keep a copy for a limited time, as described in section 3.
+- **Your voice, if you tap the microphone** — your phone's speech service (from Apple or Google) turns what you say into text. We receive the text, not the recording.
+- **Your calendar, if you ask us to add a trip** — we look up which calendars are on your phone so we can add the trip to one. We do not read your other events.
 
 ### Information collected automatically
 
@@ -37,7 +40,8 @@ When you sign in with Apple or Google, we receive the identifier they share with
 
 ## 2. What we DON'T collect
 
-- We do not access your contacts, calendar, photos, or microphone
+- We do not access your contacts
+- We do not look through your photos, read the events in your calendar, or listen in the background. We use your photos, camera, calendar and microphone only when you choose a feature that needs them, as described in section 1
 - We do not use your precise location outside the features described above
 - We do not collect health/fitness data (yet — if we ever do, we will request HealthKit/Google Fit permission explicitly)
 - We do not collect financial information; Culturo does not process payments
@@ -54,7 +58,7 @@ We use the information we collect to:
 4. **Communicate with you** — respond to your support inquiries, send transactional emails (e.g., trip-ready notifications), and (rarely) product announcements
 5. **Comply with legal obligations** — respond to lawful requests from regulators or courts, prevent fraud, enforce our Terms
 
-We use AI (currently Anthropic's Claude) to generate trip itineraries from your preferences. Your data is sent to Anthropic only as needed to generate your trip. Anthropic does not retain your data beyond what's required to complete the request, and does not use it to train their models. See [Anthropic's privacy practices](https://www.anthropic.com/legal/privacy).
+We use AI (currently Anthropic's Claude) to plan trips from your preferences and to read the pictures and text you give us. We send Anthropic only what is needed for that. Anthropic normally deletes this data within 30 days, but may keep it longer where the law requires it or to deal with misuse of its service. It does not use this data to train its models. See [Anthropic's privacy practices](https://www.anthropic.com/legal/privacy).
 
 ## 4. Who we share your information with
 
@@ -71,6 +75,8 @@ We share information with:
   - OpenWeather (weather forecasts for destinations, no personal data)
   - Expo (push notifications via device tokens)
   - PostHog (product analytics)
+  - Sentry (crash reports and app performance)
+  - RevenueCat (subscription status)
 - **Other users on a trip** — if you invite someone to a shared trip, they will see your first name and handle and may see your trip preferences as they apply to that specific trip
 - **Legal authorities** — when required by law, court order, or to prevent fraud or harm
 
@@ -133,4 +139,4 @@ Questions about this Privacy Policy or about your data? Email hello@culturoapp.c
 
 ---
 
-*Culturo is operated by Culturo LLC, based in North Carolina, USA.*
+*Culturo is operated by Culturo LLC, based in Virginia, USA.*
