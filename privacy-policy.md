@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated: June 12, 2026**
+**Last updated: December 29, 2026**
 
 This Privacy Policy explains how Culturo LLC ("we," "us," "our," or "Culturo") collects, uses, and protects information when you use the Culturo mobile application, websites, and related services (the "Service"). We've written it in plain language because the relationship between what an app does with your data and what it tells you it does should be clear.
 
@@ -25,7 +25,11 @@ We collect three categories of information:
 
 - **Usage events** — what screens you visit, what cards you tap, how long you take to make a decision. Used to improve recommendations and surface friction patterns.
 - **Device information** — device type, OS version, app version, push token. Used for delivering push notifications and diagnosing crashes.
-- **Approximate location** — when needed for "nearby" or "day-trip" features, only with your explicit permission via iOS/Android location services
+- **Approximate location** — when you ask to start a trip from where you are, or to set your home town. We round it to about 1 km before it reaches our servers.
+- **Precise location** — only if you allow location access:
+  - **Guide me today.** While a day is being guided, including when your phone is locked or you are in another app, we use your precise location to notice when you reach or leave a stop, tell you if you are running late, and suggest something nearby. It stops when the day ends or when you stop it. Your position is sent to our servers, and to Apple Maps to work out travel time. We do not save those coordinates. We do save that you reached or left a planned stop, and roughly how long you stayed.
+  - **Trip noticing (iPhone only).** If you turn it on, your phone notices when you reach planned places during a trip, even when the app is closed. We save the visit, not the coordinates.
+  - **Opening a trip under way.** The app may check whether you are near a planned stop. We save the stop and a rough distance, not the coordinates.
 
 ### Information from third parties
 
@@ -34,7 +38,7 @@ When you sign in with Apple or Google, we receive the identifier they share with
 ## 2. What we DON'T collect
 
 - We do not access your contacts, calendar, photos, or microphone
-- We do not collect precise GPS location continuously
+- We do not use your precise location outside the features described above
 - We do not collect health/fitness data (yet — if we ever do, we will request HealthKit/Google Fit permission explicitly)
 - We do not collect financial information; Culturo does not process payments
 - We do not collect biometric data
@@ -63,6 +67,7 @@ We share information with:
   - Render (backend hosting)
   - Anthropic (AI generation)
   - Google Places (geocoding, only city-level data)
+  - Apple Maps (travel times while a day is being guided)
   - OpenWeather (weather forecasts for destinations, no personal data)
   - Expo (push notifications via device tokens)
   - PostHog (product analytics)
