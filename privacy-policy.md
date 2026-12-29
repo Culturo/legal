@@ -89,7 +89,13 @@ Culturo is operated from the United States and uses service providers in the Uni
 ## 6. How long we keep your information
 
 - **Active accounts:** as long as your account exists
-- **Deleted accounts:** account data is hard-deleted 30 days after you request deletion (cancellable by signing back in)
+- **Deleted accounts:** we delete your account data 30 days after you request deletion (cancellable by signing back in). That includes your profile, your trips, your feedback and your usage history. We also tell PostHog, our analytics provider, to delete what it holds about you, which can take it a little longer to finish
+- **If you turn off "What Culturo remembers":** this also closes your account. We tell you so before you confirm, and you have 30 days to turn it back on. If you do not, we delete your account data in the same way
+- **What stays after your account is deleted:**
+  - Purchase records, kept by us and by RevenueCat. They do not include your name or email
+  - Crash and performance reports at Sentry, which carry an account number but not your name or email, and expire within 90 days
+  - A code that identifies your phone, so that one phone cannot be used to open many accounts
+  - If you planned a trip with someone else, their copy of the plan may still mention your first name
 - **Aggregated/anonymized data:** retained indefinitely for product improvement; no longer associated with you
 
 ## 7. Your rights
