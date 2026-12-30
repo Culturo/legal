@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated: December 29, 2026**
+**Last updated: December 30, 2026**
 
 This Privacy Policy explains how Culturo LLC ("we," "us," "our," or "Culturo") collects, uses, and protects information when you use the Culturo mobile application, websites, and related services (the "Service"). We've written it in plain language because the relationship between what an app does with your data and what it tells you it does should be clear.
 
@@ -29,6 +29,7 @@ We collect three categories of information:
 - **Usage events** — what screens you visit, what cards you tap, how long you take to make a decision. Used to improve recommendations and surface friction patterns.
 - **Device information** — device type, OS version, app version, push token. Used for delivering push notifications and diagnosing crashes.
 - **Approximate location** — when you ask to start a trip from where you are, or to set your home town. We round it to about 1 km before it reaches our servers.
+- **Visits to our website** — we count visits to understand what people find useful. We record the page, the site you came from, your browser, device type, screen size and language, and your internet (IP) address. The address gives a rough idea of where you are, such as your city, and helps us spot robots and misuse and estimate how many different people visit. On our moving-abroad pages we also record simple actions, such as that a country was opened, but not which one. We don't use this for advertising. We don't use cookies for it, record your screen, or link visits to your name or email. If your browser asks sites not to track you, we don't count your visit.
 - **Precise location** — only if you allow location access:
   - **Guide me today.** While a day is being guided, including when your phone is locked or you are in another app, we use your precise location to notice when you reach or leave a stop, tell you if you are running late, and suggest something nearby. It stops when the day ends or when you stop it. Your position is sent to our servers, and to Apple Maps to work out travel time. We do not save those coordinates. We do save that you reached or left a planned stop, and roughly how long you stayed.
   - **Trip noticing (iPhone only).** If you turn it on, your phone notices when you reach planned places during a trip, even when the app is closed. We save the visit, not the coordinates.
@@ -75,6 +76,7 @@ We share information with:
   - OpenWeather (weather forecasts for destinations, no personal data)
   - Expo (push notifications via device tokens)
   - PostHog (product analytics)
+  - Cloudflare (website hosting and security)
   - Sentry (crash reports and app performance)
   - RevenueCat (subscription status)
 - **Other users on a trip** — if you invite someone to a shared trip, they will see your first name and handle and may see your trip preferences as they apply to that specific trip
