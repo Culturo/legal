@@ -28,6 +28,7 @@ We collect three categories of information:
 
 - **Usage events** — what screens you visit, what cards you tap, how long you take to make a decision. Used to improve recommendations and surface friction patterns.
 - **Device information** — device type, OS version, app version, push token. Used for delivering push notifications and diagnosing crashes.
+- **Internet (IP) address** — when you use the app, our analytics provider records it with your activity. It gives a rough idea of where you are, such as your city.
 - **Approximate location** — when you ask to start a trip from where you are, or to set your home town. We round it to about 1 km before it reaches our servers.
 - **Visits to our website** — we count visits to understand what people find useful. We record the page, the site you came from, your browser, device type, screen size and language, and your internet (IP) address. The address gives a rough idea of where you are, such as your city, and helps us spot robots and misuse and estimate how many different people visit. On our moving-abroad pages we also record simple actions, such as that a country was opened, but not which one. We don't use this for advertising. We don't use cookies for it, record your screen, or link visits to your name or email. If your browser asks sites not to track you, we don't count your visit.
 - **Precise location** — only if you allow location access:
